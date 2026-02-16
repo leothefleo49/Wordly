@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6c63ff"/>
+      <stop offset="100%" style="stop-color:#a855f7"/>
+    </linearGradient>
+    <linearGradient id="tile" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#22c55e"/>
+      <stop offset="100%" style="stop-color:#16a34a"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded background -->
+  <rect width="512" height="512" rx="100" ry="100" fill="url(#bg)"/>
+  
+  <!-- Letter tiles - "W" arrangement -->
+  <!-- Row 1: W -->
+  <rect x="80" y="120" width="80" height="80" rx="12" fill="url(#tile)" opacity="0.95"/>
+  <text x="120" y="175" font-family="Arial,sans-serif" font-weight="bold" font-size="48" fill="white" text-anchor="middle">W</text>
+  
+  <rect x="170" y="120" width="80" height="80" rx="12" fill="#eab308" opacity="0.95"/>
+  <text x="210" y="175" font-family="Arial,sans-serif" font-weight="bold" font-size="48" fill="white" text-anchor="middle">O</text>
+  
+  <rect x="260" y="120" width="80" height="80" rx="12" fill="url(#tile)" opacity="0.95"/>
+  <text x="300" y="175" font-family="Arial,sans-serif" font-weight="bold" font-size="48" fill="white" text-anchor="middle">R</text>
+  
+  <rect x="350" y="120" width="80" height="80" rx="12" fill="#4b5563" opacity="0.95"/>
+  <text x="390" y="175" font-family="Arial,sans-serif" font-weight="bold" font-size="48" fill="white" text-anchor="middle">D</text>
+  
+  <!-- Row 2 -->
+  <rect x="80" y="215" width="80" height="80" rx="12" fill="#4b5563" opacity="0.95"/>
+  <text x="120" y="270" font-family="Arial,sans-serif" font-weight="bold" font-size="48" fill="white" text-anchor="middle">L</text>
+  
+  <rect x="170" y="215" width="80" height="80" rx="12" fill="url(#tile)" opacity="0.95"/>
+  <text x="210" y="270" font-family="Arial,sans-serif" font-weight="bold" font-size="48" fill="white" text-anchor="middle">Y</text>
+
+  <rect x="260" y="215" width="80" height="80" rx="12" fill="#eab308" opacity="0.7"/>
+  <rect x="350" y="215" width="80" height="80" rx="12" fill="#4b5563" opacity="0.5"/>
+
+  <!-- Row 3 - faded empty tiles -->
+  <rect x="80" y="310" width="80" height="80" rx="12" fill="white" opacity="0.15"/>
+  <rect x="170" y="310" width="80" height="80" rx="12" fill="white" opacity="0.15"/>
+  <rect x="260" y="310" width="80" height="80" rx="12" fill="white" opacity="0.1"/>
+  <rect x="350" y="310" width="80" height="80" rx="12" fill="white" opacity="0.08"/>
+</svg>
